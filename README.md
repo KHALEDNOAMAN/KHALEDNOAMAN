@@ -46,9 +46,9 @@
 | | what makes it worth reading |
 |---|---|
 | **[DroneCtrl](https://github.com/KHALEDNOAMAN/DroneCtrl)**<br/><sub>`C++` `ESP32`</sub> | Quadcopter flight controller on a fixed **250 Hz** loop. A **4-state EKF** estimates roll, pitch and the gyro's two horizontal bias terms, treating the accelerometer as an observation of gravity and inflating its covariance as the measured magnitude departs from 1 g, so a manoeuvring airframe de-weights the update instead of reading its own acceleration as tilt. Gains come from the plant, not from guessing: 1 µs of roll command gives ≈13.3 deg/s², so ωn² = 13.3·Kp, and ωn = 6 rad/s with ζ = 0.75 fixes the values. |
-| **[AutoPilot](https://github.com/KHALEDNOAMAN/AutoPilot)**<br/><sub>`C++` `ESP32` `TypeScript`</sub> | Autonomous RC car. A\* path planning, PID lane following, camera calibration, and a 2D simulator you can drive in the browser. |
-| **[RoboArm](https://github.com/KHALEDNOAMAN/RoboArm)**<br/><sub>`Arduino` `TypeScript`</sub> | 6-DOF arm with inverse kinematics, trajectory planning and servo calibration, plus a 3D simulator. |
-| **[RISC-16bit-Processor](https://github.com/KHALEDNOAMAN/RISC-16bit-Processor)**<br/><sub>`Verilog`</sub> | 16-bit RISC CPU. 5-stage pipeline, cache, hazard detection, ALU and datapath, simulated with Icarus Verilog and ModelSim. |
+| **[AutoPilot](https://github.com/KHALEDNOAMAN/AutoPilot)**<br/><sub>`C++` `ESP32` `TypeScript`</sub> | RC car controller. IR line following and ultrasonic obstacle avoidance in the firmware, PID steering, and a browser simulator that runs A\* path planning. |
+| **[RoboArm](https://github.com/KHALEDNOAMAN/RoboArm)**<br/><sub>`Arduino` `TypeScript`</sub> | 5-axis arm with a gripper. Analytic inverse kinematics, smoothstep trajectories, G-code and teach mode, plus a 3D simulator. |
+| **[RISC-16bit-Processor](https://github.com/KHALEDNOAMAN/RISC-16bit-Processor)**<br/><sub>`Verilog`</sub> | Single-cycle 16-bit RISC CPU, based on the fpga4student.com design: 8 registers, 9 ALU operations, load/store and branches. Testbench runs in CI with Icarus Verilog. |
 
 <sub>Everything below is real work too, in networking, infrastructure and the web. This section is the part I would want to be asked about in an interview.</sub>
 
@@ -137,8 +137,8 @@ Built and tested, release to the npm registry pending.
 | Project | Description | Tech |
 |---------|-------------|------|
 | [**DroneCtrl**](https://github.com/KHALEDNOAMAN/DroneCtrl) | Quadcopter flight controller: fixed 250 Hz loop, 4-state EKF, gains derived from a plant model, 53 host tests | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) |
-| [**AutoPilot**](https://github.com/KHALEDNOAMAN/AutoPilot) | Autonomous RC car: A* path planning, PID lane following, camera calibration, browser simulator | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| [**RoboArm**](https://github.com/KHALEDNOAMAN/RoboArm) | 6-DOF robotic arm with inverse kinematics, trajectory planning & servo calibration | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) |
+| [**AutoPilot**](https://github.com/KHALEDNOAMAN/AutoPilot) | RC car controller: IR line following, ultrasonic obstacle avoidance, PID steering, A* in the browser simulator | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| [**RoboArm**](https://github.com/KHALEDNOAMAN/RoboArm) | 5-axis robotic arm with gripper: inverse kinematics, smoothstep trajectories, G-code | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) |
 | [**VehiclePulse**](https://github.com/KHALEDNOAMAN/VehiclePulse) | OBD-II vehicle diagnostics with real-time dashboard, alerts & data logging | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) |
 
 ---
@@ -149,7 +149,7 @@ Built and tested, release to the npm registry pending.
 |---------|-------------|------|
 | [**DSA-Cpp**](https://github.com/KHALEDNOAMAN/DSA-Cpp) | Complete DSA: sorting, graphs, DP, trees, heaps, tries, sliding window, intervals | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
 | [**CPP-DesignPatterns**](https://github.com/KHALEDNOAMAN/CPP-DesignPatterns) | 23+ patterns: creational, structural, behavioral, concurrency, architectural | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
-| [**RISC-16bit-Processor**](https://github.com/KHALEDNOAMAN/RISC-16bit-Processor) | 16-bit RISC CPU with 5-stage pipeline, cache & hazard detection | ![Verilog](https://img.shields.io/badge/-Verilog-543978?style=flat-square) |
+| [**RISC-16bit-Processor**](https://github.com/KHALEDNOAMAN/RISC-16bit-Processor) | Single-cycle 16-bit RISC CPU (fpga4student.com design) with testbench in CI | ![Verilog](https://img.shields.io/badge/-Verilog-543978?style=flat-square) |
 | [**Digital-Logic-Labs**](https://github.com/KHALEDNOAMAN/Digital-Logic-Labs) | ALU, FSM, CPU datapath, VGA controller, I2C, PWM, seven-segment | ![Verilog](https://img.shields.io/badge/-Verilog-543978?style=flat-square) |
 
 

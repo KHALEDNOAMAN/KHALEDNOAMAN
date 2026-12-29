@@ -5,7 +5,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Computer_Engineer-0d1117?style=for-the-badge&logo=processingfoundation&logoColor=00d4ff" />
-<img src="https://img.shields.io/badge/Open_Source_Contributor-0d1117?style=for-the-badge&logo=opensourceinitiative&logoColor=7c3aed" />
+<img src="https://img.shields.io/badge/Open_Source_Projects-0d1117?style=for-the-badge&logo=opensourceinitiative&logoColor=7c3aed" />
 <img src="https://img.shields.io/badge/Available_for_Hire-0d1117?style=for-the-badge&logo=handshake&logoColor=00ff88" />
 
 <br/>
@@ -120,7 +120,9 @@ const khaled = {
 
 ---
 
-## Published npm Packages
+## npm Packages
+
+Built and tested, release to the npm registry pending.
 
 | Package | Description | Install |
 |---------|-------------|---------|
@@ -134,8 +136,8 @@ const khaled = {
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [**DroneCtrl**](https://github.com/KHALEDNOAMAN/DroneCtrl) | Quadcopter flight controller with PID stabilization, GPS waypoints & failsafe modes | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) |
-| [**AutoPilot**](https://github.com/KHALEDNOAMAN/AutoPilot) | Autonomous vehicle with lane detection, camera calibration & PID steering | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) |
+| [**DroneCtrl**](https://github.com/KHALEDNOAMAN/DroneCtrl) | Quadcopter flight controller: fixed 250 Hz loop, 4-state EKF, gains derived from a plant model, 53 host tests | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) |
+| [**AutoPilot**](https://github.com/KHALEDNOAMAN/AutoPilot) | Autonomous RC car: A* path planning, PID lane following, camera calibration, browser simulator | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | [**RoboArm**](https://github.com/KHALEDNOAMAN/RoboArm) | 6-DOF robotic arm with inverse kinematics, trajectory planning & servo calibration | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) |
 | [**VehiclePulse**](https://github.com/KHALEDNOAMAN/VehiclePulse) | OBD-II vehicle diagnostics with real-time dashboard, alerts & data logging | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) |
 
@@ -159,7 +161,7 @@ const khaled = {
 |---------|-------------|------|
 | [**NetScope**](https://github.com/KHALEDNOAMAN/NetScope) | Network monitoring & packet analysis dashboard with real-time traffic visualization and threat detection | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Scapy](https://img.shields.io/badge/-Scapy-2496ED?style=flat-square) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
 | [**InfraGuard**](https://github.com/KHALEDNOAMAN/InfraGuard) | Infrastructure health monitor for VMs, containers & servers with SSH checks, alerts & dashboards | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Paramiko](https://img.shields.io/badge/-SSH-000?style=flat-square) |
-| [**NetAutomate**](https://github.com/KHALEDNOAMAN/NetAutomate) | Network automation toolkit for router/switch/firewall config — VLAN provisioning, ACL management & compliance | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Netmiko](https://img.shields.io/badge/-Netmiko-0078D4?style=flat-square) ![NAPALM](https://img.shields.io/badge/-NAPALM-FF6F00?style=flat-square) |
+| [**NetAutomate**](https://github.com/KHALEDNOAMAN/NetAutomate) | Network automation toolkit for router/switch/firewall config: VLAN provisioning, ACL management & compliance | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Netmiko](https://img.shields.io/badge/-Netmiko-0078D4?style=flat-square) ![NAPALM](https://img.shields.io/badge/-NAPALM-FF6F00?style=flat-square) |
 | [**CloudNet-Sim**](https://github.com/KHALEDNOAMAN/CloudNet-Sim) | Virtual network & cloud simulator with SDN controller, firewall rules, load balancing & topology builder | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NetworkX](https://img.shields.io/badge/-NetworkX-4B8BBE?style=flat-square) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
 
 ---
@@ -168,12 +170,12 @@ const khaled = {
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [**OpsFlow**](https://github.com/KHALEDNOAMAN/OpsFlow) | Infrastructure Operations Platform — Server Monitoring, CVE Intelligence, Backup Automation & Incident Management with n8n workflows | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| [**OpsFlow**](https://github.com/KHALEDNOAMAN/OpsFlow) | Infrastructure Operations Platform: Server Monitoring, CVE Intelligence, Backup Automation & Incident Management with n8n workflows | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
 | [**CareerFlow-AI**](https://github.com/KHALEDNOAMAN/CareerFlow-AI) | AI-Powered Career Platform with CV Analysis, Job Matching, Skill Gap Detection & Automated Workflows | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) |
-| [**InfraOps**](https://github.com/KHALEDNOAMAN/InfraOps) | Data Center & IT Asset Management — Rack Management, Asset Lifecycle, Capacity Planning & Change Management | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| [**NetKit**](https://github.com/KHALEDNOAMAN/NetKit) | Network Diagnostic Toolkit — WiFi Doctor, Device Discovery & Service Health Monitor in one CLI tool | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![CLI](https://img.shields.io/badge/-CLI-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
-| [**DevShield**](https://github.com/KHALEDNOAMAN/DevShield) | Developer Security Toolkit — Secret Leak Prevention, Config Comparison & Git Pre-commit Hooks | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Security](https://img.shields.io/badge/-Security-EF4444?style=flat-square&logo=shieldsdotio&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) |
-| [**MeetCost**](https://github.com/KHALEDNOAMAN/MeetCost) | Real-time Meeting Cost Calculator — See how much your meeting costs as it happens. Beautiful PWA | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PWA](https://img.shields.io/badge/-PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white) |
+| [**InfraOps**](https://github.com/KHALEDNOAMAN/InfraOps) | Data Center & IT Asset Management: Rack Management, Asset Lifecycle, Capacity Planning & Change Management | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| [**NetKit**](https://github.com/KHALEDNOAMAN/NetKit) | Network Diagnostic Toolkit: WiFi Doctor, Device Discovery & Service Health Monitor in one CLI tool | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![CLI](https://img.shields.io/badge/-CLI-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
+| [**DevShield**](https://github.com/KHALEDNOAMAN/DevShield) | Developer Security Toolkit: Secret Leak Prevention, Config Comparison & Git Pre-commit Hooks | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Security](https://img.shields.io/badge/-Security-EF4444?style=flat-square&logo=shieldsdotio&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| [**MeetCost**](https://github.com/KHALEDNOAMAN/MeetCost) | Real-time Meeting Cost Calculator: See how much your meeting costs as it happens. Beautiful PWA | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PWA](https://img.shields.io/badge/-PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white) |
 
 ---
 
@@ -190,15 +192,15 @@ const khaled = {
 
 ---
 
-## Open Source Contributions
+## Open Source I Learn From
 
-| Project | Stars | My Contribution |
+| Project | Stars | What it is |
 |---------|-------|-----------------|
 | [**ardupilot**](https://github.com/ArduPilot/ardupilot) | 16K+ | Drone autopilot firmware |
 | [**arduino-esp32**](https://github.com/espressif/arduino-esp32) | 17K+ | ESP32 Arduino core |
-| [**cp-algorithms**](https://github.com/cp-algorithms/cp-algorithms) | 11K+ | Competitive programming tips |
-| [**MyTinySTL**](https://github.com/Alinshans/MyTinySTL) | 12K+ | English quickstart guide |
-| [**Awesome-Embedded**](https://github.com/nhivp/Awesome-Embedded) | 9K+ | Modern ESP32 & RTOS resources |
+| [**cp-algorithms**](https://github.com/cp-algorithms/cp-algorithms) | 11K+ | Algorithms and data structures reference |
+| [**MyTinySTL**](https://github.com/Alinshans/MyTinySTL) | 12K+ | Small STL implementation in C++11 |
+| [**Awesome-Embedded**](https://github.com/nhivp/Awesome-Embedded) | 9K+ | Curated embedded systems resources |
 
 ---
 

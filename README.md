@@ -120,9 +120,7 @@ const khaled = {
 
 ---
 
-## npm Packages
-
-Built and tested, release to the npm registry pending.
+## Published npm Packages
 
 | Package | Description | Install |
 |---------|-------------|---------|

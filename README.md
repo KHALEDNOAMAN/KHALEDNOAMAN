@@ -35,7 +35,7 @@
 
 <img src="https://img.shields.io/badge/control_loop-250_Hz-0d1117?style=for-the-badge&labelColor=161b22&color=00d4ff" />
 <img src="https://img.shields.io/badge/estimator-4--state_EKF-0d1117?style=for-the-badge&labelColor=161b22&color=7c3aed" />
-<img src="https://img.shields.io/badge/host_tests-53_passing-0d1117?style=for-the-badge&labelColor=161b22&color=00ff88" />
+<img src="https://img.shields.io/badge/host_tests-90_passing-0d1117?style=for-the-badge&labelColor=161b22&color=00ff88" />
 <img src="https://img.shields.io/badge/fault_scenarios-9-0d1117?style=for-the-badge&labelColor=161b22&color=00d4ff" />
 <img src="https://img.shields.io/badge/Monte_Carlo-800_runs-0d1117?style=for-the-badge&labelColor=161b22&color=7c3aed" />
 
@@ -134,7 +134,7 @@ const khaled = {
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [**DroneCtrl**](https://github.com/KHALEDNOAMAN/DroneCtrl) | Quadcopter flight controller: fixed 250 Hz loop, 4-state EKF, gains derived from a plant model, 53 host tests | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) |
+| [**DroneCtrl**](https://github.com/KHALEDNOAMAN/DroneCtrl) | Quadcopter flight controller: fixed 250 Hz loop, 4-state EKF, gains derived from a plant model, 90 host tests | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) |
 | [**AutoPilot**](https://github.com/KHALEDNOAMAN/AutoPilot) | RC car controller: IR line following, ultrasonic obstacle avoidance, PID steering, A* in the browser simulator | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | [**RoboArm**](https://github.com/KHALEDNOAMAN/RoboArm) | 5-axis robotic arm with gripper: inverse kinematics, smoothstep trajectories, G-code | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) |
 | [**VehiclePulse**](https://github.com/KHALEDNOAMAN/VehiclePulse) | OBD-II vehicle diagnostics with real-time dashboard, alerts & data logging | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) |

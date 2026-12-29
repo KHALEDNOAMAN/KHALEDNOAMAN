@@ -253,7 +253,7 @@
 <text x="400" y="332" fill="#4493f8" font-size="17" font-weight="700">4-state</text>
 <text x="400" y="350" fill="#8b949e" font-size="10">EKF</text>
 <line x1="472" y1="312" x2="472" y2="356" stroke="#262c36"/>
-<text x="484" y="332" fill="#4493f8" font-size="17" font-weight="700">53</text>
+<text x="484" y="332" fill="#4493f8" font-size="17" font-weight="700">90</text>
 <text x="484" y="350" fill="#8b949e" font-size="10">host tests</text>
 </g>
 <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3499;0.3619;0.5313;0.5373;1" dur="18.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0,8;0,8;0,0;0,0;0,8;0,8" keyTimes="0;0.3499;0.3619;0.5313;0.5373;1" dur="18.0s" repeatCount="indefinite"/>

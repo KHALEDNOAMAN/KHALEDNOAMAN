@@ -61,5 +61,5 @@
 
   <path d="M288,150 L137,150 L137,90" stroke="#6639ba" stroke-width="2" fill="none" marker-end="url(#af)"/>
 
-  <text x="8" y="198" fill="#848d97" font-size="12">fixed 250 Hz &#183; gains derived from the plant &#183; 53 host tests &#183; 9 fault-injection scenarios &#183; 800-run Monte Carlo</text>
+  <text x="8" y="198" fill="#848d97" font-size="12">fixed 250 Hz &#183; gains derived from the plant &#183; 90 host tests &#183; 9 fault-injection scenarios &#183; 800-run Monte Carlo</text>
 </svg>
